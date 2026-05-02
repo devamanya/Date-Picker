@@ -1,0 +1,114 @@
+:root {
+    --primary: #4f46e5;
+    --text-dark: #111827;
+    --text-muted: #6b7280;
+    --bg-card: #ffffff;
+    --border: #e5e7eb;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.datepicker {
+    background: var(--bg-card);
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border);
+    padding: 1rem;
+}
+
+.datepicker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.current-month {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.nav-btn {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 8px;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.nav-btn:hover { background: #f9fafb; color: var(--text-dark); }
+
+/* The Grid System */
+.days-of-week, .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+}
+
+.days-of-week {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.day {
+    font-size: 0.875rem;
+    padding: 8px 0;
+    cursor: pointer;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.day:hover:not(.padding) {
+    background-color: #eff6ff;
+    color: var(--primary);
+}
+
+.day.padding { color: #d1d5db; cursor: default; }
+
+.day.today {
+    color: var(--primary);
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.day.selected {
+    background-color: var(--primary) !important;
+    color: white !important;
+}
+
+.datepicker-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+button[class^="btn-"] {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-secondary { background: none; color: var(--text-muted); }
+.btn-primary { background: var(--primary); color: white; }
