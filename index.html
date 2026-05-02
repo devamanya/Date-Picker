@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Datepicker UI | CSS Grid Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="datepicker">
+        <!-- Datepicker Header -->
+        <div class="datepicker-header">
+            <button class="nav-btn" aria-label="Previous month">&lt;</button>
+            <h2 class="current-month">October 2026</h2>
+            <button class="nav-btn" aria-label="Next month">&gt;</button>
+        </div>
+
+        <!-- Days of the Week -->
+        <div class="days-of-week">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+
+        <!-- Calendar Grid -->
+        <div class="calendar-grid">
+            <!-- Empty slots for previous month padding -->
+            <span class="day padding">27</span>
+            <span class="day padding">28</span>
+            <span class="day padding">29</span>
+            <span class="day padding">30</span>
+            
+            <!-- Current Month Days -->
+            <span class="day">1</span>
+            <span class="day">2</span>
+            <span class="day">3</span>
+            <span class="day today">4</span>
+            <span class="day">5</span>
+            <span class="day">6</span>
+            <span class="day">7</span>
+            <span class="day">8</span>
+            <span class="day">9</span>
+            <span class="day selected">10</span>
+            <span class="day">11</span>
+            <span class="day">12</span>
+            <span class="day">13</span>
+            <span class="day">14</span>
+            <span class="day">15</span>
+            <span class="day">16</span>
+            <span class="day">17</span>
+            <span class="day">18</span>
+            <span class="day">19</span>
+            <span class="day">20</span>
+            <span class="day">21</span>
+            <span class="day">22</span>
+            <span class="day">23</span>
+            <span class="day">24</span>
+            <span class="day">25</span>
+            <span class="day">26</span>
+            <span class="day">27</span>
+            <span class="day">28</span>
+            <span class="day">29</span>
+            <span class="day">30</span>
+            <span class="day">31</span>
+        </div>
+
+        <div class="datepicker-footer">
+            <button class="btn-secondary">Clear</button>
+            <button class="btn-primary">Apply</button>
+        </div>
+    </div>
+
+</body>
+</html>
